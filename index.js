@@ -125,7 +125,7 @@ bot.onText(/^\/cek(?:@\w+)?(?:\s+(.+))?$/, async (msg, match) => {
       const slug = query.split('/').filter(Boolean).pop().replace(/^@/, '');
       user = Object.values(db).find(x => (x.username || '').toLowerCase() === slug.toLowerCase());
     }
-    if (!user) return bot.sendMessage(msg.chat.id, 'Data belum ditemukan. Minta pengguna chat /start ke bot atau gunakan /cek sebagai reply pesannya.');
+    if (!user) return bot.sendMessage(msg.chat.id, 'Data belum ditemukan. Coba gunakan /cek sebagai reply pada pesan target. Perintah reply tidak membutuhkan target /start. Pencarian username/ID hanya tersedia untuk akun yang pernah terlihat oleh bot.');
     await sendCard(msg.chat.id, user, msg.message_id);
   } catch (e) {
     console.error(e);
