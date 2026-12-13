@@ -1,0 +1,16 @@
+{
+  "name": "telegram-id-card",
+  "version": "1.0.0",
+  "description": "Telegram ID Card bot built with Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "sharp": "^0.34.5"
+  }
+}
